@@ -1,55 +1,332 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Facebook Clone</title>
-  <link rel="stylesheet" href="./style.css">
- 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facebook</title>
+    <link rel="stylesheet" href="./style.css">
 </head>
 <body>
 
-  <div class="navbar">
-    <div class="logo">facebook</div>
+    <header>
+        <div class="header-left">
+            <i class="fab fa-facebook fb-logo"></i>
+            <div class="search-bar">
+                <i class="fas fa-search" style="color: #65676B;"></i>
+                <input type="text" placeholder="Search Facebook">
+            </div>
+        </div>
 
-    <div class="search-box">
-      <input type="text" placeholder="Search Facebook">
+        <div class="header-center">
+            <div class="nav-tab active" title="Home">
+                <i class="fas fa-home"></i>
+            </div>
+            <div class="nav-tab" title="Watch">
+                <i class="fas fa-tv"></i>
+            </div>
+            <div class="nav-tab" title="Marketplace">
+                <i class="fas fa-store"></i>
+            </div>
+            <div class="nav-tab" title="Groups">
+                <i class="fas fa-users"></i>
+            </div>
+            <div class="nav-tab" title="Gaming">
+                <i class="fas fa-gamepad"></i>
+            </div>
+        </div>
+
+        <div class="header-right">
+            <div class="icon-circle" title="Menu">
+                <i class="fas fa-th"></i>
+            </div>
+            <div class="icon-circle" title="Messenger">
+                <i class="fab fa-facebook-messenger"></i>
+            </div>
+            <div class="icon-circle" title="Notifications">
+                <i class="fas fa-bell"></i>
+            </div>
+            <img src="https://picsum.photos/seed/me/40/40" alt="Profile" style="width: 40px; height: 40px; border-radius: 50%; cursor: pointer;">
+        </div>
+    </header>
+    <div class="main-container">
+        <aside class="sidebar">
+            <div class="sidebar-row">
+                <img src="https://picsum.photos/seed/me/40/40" alt="User">
+                <h4>John Doe</h4>
+            </div>
+            <div class="sidebar-row">
+                <i class="fas fa-user-friends" style="color: #1877F2; width: 30px; text-align: center;"></i>
+                <h4>Friends</h4>
+            </div>
+            <div class="sidebar-row">
+                <i class="fas fa-clock" style="color: #1877F2; width: 30px; text-align: center;"></i>
+                <h4>Memories</h4>
+            </div>
+            <div class="sidebar-row">
+                <i class="fas fa-bookmark" style="color: #A033FF; width: 30px; text-align: center;"></i>
+                <h4>Saved</h4>
+            </div>
+            <div class="sidebar-row">
+                <i class="fas fa-users" style="color: #1877F2; width: 30px; text-align: center;"></i>
+                <h4>Groups</h4>
+            </div>
+            <div class="sidebar-row">
+                <i class="fas fa-video" style="color: #1877F2; width: 30px; text-align: center;"></i>
+                <h4>Video</h4>
+            </div>
+            <div class="sidebar-row">
+                <i class="fas fa-store" style="color: #1877F2; width: 30px; text-align: center;"></i>
+                <h4>Marketplace</h4>
+            </div>
+            <div class="sidebar-divider">
+
+            </div>
+            <div class="section-title">Your Shortcuts</div>
+            <div class="sidebar-row">
+                <img src="https://picsum.photos/seed/grp1/40/40" alt="Group">
+                <h4>Web Developers Group</h4>
+            </div>
+            <div class="sidebar-row">
+                <img src="https://picsum.photos/seed/grp2/40/40" alt="Group">
+                <h4>HTML & CSS Masters</h4>
+            </div>
+        </aside>
+        <main class="feed">
+
+            <div class="story-reel">
+                <div class="story-card story-create">
+                    <img src="https://picsum.photos/seed/me/110/150" class="story-bg" alt="My Story">
+                    <div class="plus-icon"><i class="fas fa-plus"></i></div>
+                    <h4>Create Story</h4>
+                </div>
+                
+                <div class="story-card">
+                    <img src="https://picsum.photos/seed/s1/110/200" class="story-bg" alt="Story">
+                    <img src="https://picsum.photos/seed/u1/40/40" class="story-avatar" alt="User">
+                    <h4>Sarah Smith</h4>
+                </div>
+
+                <div class="story-card">
+                    <img src="https://picsum.photos/seed/s2/110/200" class="story-bg" alt="Story">
+                    <img src="https://picsum.photos/seed/u2/40/40" class="story-avatar" alt="User">
+                    <h4>Mike Ross</h4>
+                </div>
+
+                <div class="story-card">
+                    <img src="https://picsum.photos/seed/s3/110/200" class="story-bg" alt="Story">
+                    <img src="https://picsum.photos/seed/u3/40/40" class="story-avatar" alt="User">
+                    <h4>Jessica P.</h4>
+                </div>
+                
+                <div class="story-card">
+                    <img src="https://picsum.photos/seed/s4/110/200" class="story-bg" alt="Story">
+                    <img src="https://picsum.photos/seed/u4/40/40" class="story-avatar" alt="User">
+                    <h4>Travel Co.</h4>
+                </div>
+            </div>
+            <div class="create-post">
+                <div class="create-post-top">
+                    <img src="https://picsum.photos/seed/me/40/40" alt="Me">
+                    <div class="create-post-input">What's on your mind, John?</div>
+                </div>
+                <div class="sidebar-divider">
+                </div>
+                <div class="create-post-bottom">
+                    <div class="cp-option">
+                        <i class="fas fa-video" style="color: #F02849;"></i>
+                        Live Video
+                    </div>
+                    <div class="cp-option">
+                        <i class="fas fa-images" style="color: #45BD62;"></i>
+                        Photo/Video
+                    </div>
+                    <div class="cp-option">
+                        <i class="far fa-smile" style="color: #F7B928;"></i>
+                        Feeling/Activity
+                    </div>
+                </div>
+            </div>
+
+            <!-- Post 1 -->
+            <article class="post">
+                <div class="post-header">
+                    <div class="post-author-info">
+                        <img src="https://picsum.photos/seed/tech1/40/40" alt="Author">
+                        <div class="author-details">
+                            <h3>Tech Crunch Daily</h3>
+                            <p>2h · <i class="fas fa-globe-americas"></i></p>
+                        </div>
+                    </div>
+                    <div class="post-options">
+                        <i class="fas fa-ellipsis-h"></i>
+                    </div>
+                </div>
+                <div class="post-content">
+                    <p>The new iteration of web development is here! Static sites are making a huge comeback due to speed and security. What do you think about the JAMstack?</p>
+                </div>
+                <img src="https://picsum.photos/seed/code/680/400" class="post-image" alt="Post Image">
+                <div class="post-stats">
+                    <div class="stats-likes">
+                        <div class="like-icon-circle"><i class="fas fa-thumbs-up"></i></div>
+                        <span>2.5K</span>
+                    </div>
+                    <div class="stats-comments">
+                        <span>456 Comments · 89 Shares</span>
+                    </div>
+                </div>
+                <div class="sidebar-divider"></div>
+                <div class="post-actions">
+                    <div class="action-btn" onclick="toggleLike(this)">
+                        <i class="far fa-thumbs-up"></i> Like
+                    </div>
+                    <div class="action-btn">
+                        <i class="far fa-comment-alt"></i> Comment
+                    </div>
+                    <div class="action-btn">
+                        <i class="fas fa-share"></i> Share
+                    </div>
+                </div>
+            </article>
+
+            <!-- Post 2 -->
+            <article class="post">
+                <div class="post-header">
+                    <div class="post-author-info">
+                        <img src="https://picsum.photos/seed/travel/40/40" alt="Author">
+                        <div class="author-details">
+                            <h3>Adventure Awaits</h3>
+                            <p>5h · <i class="fas fa-globe-americas"></i></p>
+                        </div>
+                    </div>
+                    <div class="post-options">
+                        <i class="fas fa-ellipsis-h"></i>
+                    </div>
+                </div>
+                <div class="post-content">
+                    <p>Just arrived in Switzerland! The view is absolutely breathtaking. 🏔️✈️ #Travel #Switzerland #Holiday</p>
+                </div>
+                <img src="https://picsum.photos/seed/mountain/680/450" class="post-image" alt="Post Image">
+                <div class="post-stats">
+                    <div class="stats-likes">
+                        <div class="like-icon-circle"><i class="fas fa-thumbs-up"></i></div>
+                        <span>12K</span>
+                    </div>
+                    <div class="stats-comments">
+                        <span>1.2K Comments · 5K Shares</span>
+                    </div>
+                </div>
+                <div class="sidebar-divider"></div>
+                <div class="post-actions">
+                    <div class="action-btn" onclick="toggleLike(this)">
+                        <i class="far fa-thumbs-up"></i> Like
+                    </div>
+                    <div class="action-btn">
+                        <i class="far fa-comment-alt"></i> Comment
+                    </div>
+                    <div class="action-btn">
+                        <i class="fas fa-share"></i> Share
+                    </div>
+                </div>
+            </article>
+
+        </main>
+        <aside class="right-sidebar">
+            <div class="sponsored">
+                <div class="sponsored-link">
+                    <span>Sponsored</span>
+                    <a href="#">Create Ad</a>
+                </div>
+                <div class="ad-row">
+                    <img src="https://picsum.photos/seed/ad1/120/120" alt="Ad">
+                    <div class="ad-info">
+                        <h5>Learn Coding Fast</h5>
+                        <p>code-academy.com</p>
+                    </div>
+                </div>
+                <div class="ad-row">
+                    <img src="https://picsum.photos/seed/ad2/120/120" alt="Ad">
+                    <div class="ad-info">
+                        <h5>Best Headphones 2023</h5>
+                        <p>tech-review.io</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sidebar-divider"></div>
+
+            <!-- Contacts -->
+            <div class="section-title" style="display: flex; justify-content: space-between; align-items: center;">
+                <span>Contacts</span>
+                <div class="contact-icons" style="display: flex; gap: 15px; color: var(--fb-text-secondary);">
+                    <i class="fas fa-video"></i>
+                    <i class="fas fa-search"></i>
+                    <i class="fas fa-ellipsis-h"></i>
+                </div>
+            </div>
+
+            <div class="contact-list">
+                <div class="contact">
+                    <div class="contact-avatar-container">
+                        <img src="https://picsum.photos/seed/c1/40/40" alt="Contact">
+                        <div class="online-status"></div>
+                    </div>
+                    <span class="contact-name">Alice Johnson</span>
+                </div>
+                <div class="contact">
+                    <div class="contact-avatar-container">
+                        <img src="https://picsum.photos/seed/c2/40/40" alt="Contact">
+                        <div class="online-status"></div>
+                    </div>
+                    <span class="contact-name">Bob Williams</span>
+                </div>
+                <div class="contact">
+                    <div class="contact-avatar-container">
+                        <img src="https://picsum.photos/seed/c3/40/40" alt="Contact">
+                        <div class="online-status"></div>
+                    </div>
+                    <span class="contact-name">Charlie Davis</span>
+                </div>
+                <div class="contact">
+                    <div class="contact-avatar-container">
+                        <img src="https://picsum.photos/seed/c4/40/40" alt="Contact">
+                        <div class="online-status"></div>
+                    </div>
+                    <span class="contact-name">Diana Prince</span>
+                </div>
+                <div class="contact">
+                    <div class="contact-avatar-container">
+                        <img src="https://picsum.photos/seed/c5/40/40" alt="Contact">
+                        <div class="online-status"></div>
+                    </div>
+                    <span class="contact-name">Evan Wright</span>
+                </div>
+                <div class="contact">
+                    <div class="contact-avatar-container">
+                        <img src="https://picsum.photos/seed/c6/40/40" alt="Contact">
+                    </div>
+                    <span class="contact-name">Fiona Gallagher</span>
+                </div>
+            </div>
+        </aside>
+
     </div>
 
-    <div class="nav-links">
-      <a href="#">Home</a>
-      <a href="#">Friends</a>
-      <a href="#">Videos</a>
-      <a href="#">Profile</a>
-    </div>
-  </div>
-
-  <div class="container">
-
-    <div class="sidebar">
-      <ul>
-        <li>👤 Your Profile</li>
-        <li>👥 Friends</li>
-        <li>📷 Photos</li>
-        <li>🎥 Videos</li>
-        <li>🛒 Marketplace</li>
-        <li>⚙ Settings</li>
-      </ul>
-    </div>
-
-    <div class="feed">
-      <div class="post-box">
-        <input type="text" placeholder="What's on your mind?">
-      </div>
-
-      <div class="post">
-        <h3>Jawad Akbar</h3>
-        <p>Today is a beautiful day 🌞</p>
-        <img src="./file_000000008c8071fda30c454e286d9e4b.png" alt="Post Image">
-      </div>
-    </div>
-
-  </div>
-
+    <script>
+        function toggleLike(element) {
+            element.classList.toggle('liked');
+            
+            const icon = element.querySelector('i');
+            
+            if (element.classList.contains('liked')) {
+                icon.classList.remove('far');
+                icon.classList.add('fas');
+                element.style.color = '#1877F2';
+            } else {
+                icon.classList.remove('fas');
+                icon.classList.add('far');
+                element.style.color = '#65676B';
+            }
+        }
+    </script>
 </body>
 </html>
