@@ -8,8 +8,8 @@
             --fb-border: #CED0D4;
             --fb-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
             --header-height: 56px;
-            --nav-width: 360px; /* Left Sidebar */
-            --contacts-width: 360px; /* Right Sidebar */
+            --nav-width: 360px; 
+            --contacts-width: 360px; 
         }
 
         * {
@@ -25,7 +25,6 @@
             overflow-x: hidden;
         }
 
-        /* --- Header / Navbar --- */
         header {
             display: flex;
             justify-content: space-between;
@@ -80,7 +79,7 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            height: 90%; /* Slight gap from bottom */
+            height: 90%; 
             width: 110px;
             border-radius: 8px;
             cursor: pointer;
@@ -123,7 +122,6 @@
             background-color: #d8dadf;
         }
 
-        /* --- Main Layout --- */
         .main-container {
             display: flex;
             justify-content: space-between;
@@ -131,7 +129,6 @@
             max-width: 100%;
         }
 
-        /* --- Left Sidebar --- */
         .sidebar {
             width: var(--nav-width);
             position: sticky;
@@ -191,10 +188,9 @@
             padding: 10px;
         }
 
-        /* --- Feed (Center) --- */
         .feed {
             flex: 1;
-            max-width: 680px; /* Standard FB width */
+            max-width: 680px; 
             margin: 0 auto;
             display: flex;
             flex-direction: column;
@@ -202,7 +198,6 @@
             padding-bottom: 20px;
         }
 
-        /* Stories */
         .story-reel {
             display: flex;
             gap: 8px;
@@ -285,7 +280,6 @@
             text-shadow: none;
         }
 
-        /* Create Post */
         .create-post {
             background: var(--fb-white);
             border-radius: 8px;
@@ -345,7 +339,6 @@
             background-color: var(--fb-hover);
         }
 
-        /* Post */
         .post {
             background: var(--fb-white);
             border-radius: 8px;
@@ -487,7 +480,6 @@
             color: var(--fb-blue);
         }
 
-        /* --- Right Sidebar (Contacts) --- */
         .right-sidebar {
             width: var(--contacts-width);
             position: sticky;
@@ -495,7 +487,7 @@
             height: calc(100vh - 80px);
             overflow-y: auto;
             padding-right: 16px;
-            display: none; /* Hidden on small screens */
+            display: none; 
         }
 
         .contact-list {
@@ -543,7 +535,6 @@
             font-weight: 500;
         }
 
-        /* --- Sponsored Section --- */
         .sponsored {
             margin-bottom: 20px;
         }
@@ -585,7 +576,6 @@
             color: var(--fb-text-secondary);
         }
 
-        /* --- Responsive Queries --- */
         @media (min-width: 900px) {
             .right-sidebar {
                 display: block;
